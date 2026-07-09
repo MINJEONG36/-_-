@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>삿포로 4박 5일 여행 일정</title>
+    <style>
+        body {
+            font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            color: #1a5f7a;
+            margin-bottom: 30px;
+        }
+        .day-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+            overflow: hidden;
+        }
+        .day-header {
+            background-color: #227c9d;
+            color: white;
+            padding: 15px 20px;
+            margin: 0;
+            font-size: 1.2em;
+        }
+        .place {
+            display: flex;
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        .place:last-child {
+            border-bottom: none;
+        }
+        /* 이미지 스타일 설정 */
+        .place img {
+            width: 160px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-right: 20px;
+            background-color: #ddd; /* 사진이 없을 때 회색 배경 */
+        }
+        .place-info {
+            flex: 1;
+        }
+        .place-info h3 {
+            margin: 0 0 10px 0;
+            color: #118ab2;
+        }
+        .place-info p {
+            margin: 5px 0;
+            font-size: 0.95em;
+            color: #555;
+        }
+        .tag {
+            display: inline-block;
+            background-color: #e0fbfc;
+            color: #0077b6;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.8em;
+            margin-top: 5px;
+            font-weight: bold;
+        }
+        
+        /* 모바일 화면 대응 */
+        @media (max-width: 600px) {
+            .place { flex-direction: column; }
+            .place img { width: 100%; height: 200px; margin-bottom: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>❄️ 삿포로 4박 5일 핵심 여행 일정</h1>
+
+    <div class="day-card">
+        <h2 class="day-header">Day 1: 도심의 매력과 미식 탐방</h2>
+        
+        <div class="place">
+            <img src="https://placehold.co/400x300?text=Odori+Park" alt="오도리 공원">
+            <div class="place-info">
+                <h3>오도리 공원</h3>
+                <p>삿포로 도심을 가로지르는 광활한 공원입니다.</p>
+                <span class="tag">눈축제, 비어 가든 명소</span>
+            </div>
+        </div>
+        
+        <div class="place">
+            <img src="https://placehold.co/400x300?text=TV+Tower" alt="삿포로 TV 타워">
+            <div class="place-info">
+                <h3>삿포로 TV 타워</h3>
+                <p>오도리 공원 동쪽 끝에 자리한 삿포로의 랜드마크입니다.</p>
+                <span class="tag">시내 전경 전망대</span> <span class="tag">아름다운 라이트업</span>
+            </div>
+        </div>
+
+        <div class="place">
+            <img src="https://placehold.co/400x300?text=Susukino" alt="스스키노">
+            <div class="place-info">
+                <h3>스스키노</h3>
+                <p>도쿄 이북에서 가장 큰 규모를 자랑하는 최대 번화가입니다.</p>
+                <span class="tag">라멘, 징기스칸 미식 탐방</span> <span class="tag">활기찬 밤문화</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="day-card">
+        <h2 class="day-header">Day 2: 고즈넉한 신사와 파노라마 야경</h2>
+        
+        <div class="place">
+            <img src="https://placehold.co/400x300?text=Hokkaido+Shrine" alt="홋카이도 신궁">
+            <div class="place-info">
+                <h3>홋카이도 신궁</h3>
+                <p>울창한 숲속에 자리 잡은 홋카이도 최대 규모의 신사입니다.</p>
+                <span class="tag">평화로운 자연</span> <span class="tag">벚꽃 및 단풍 명소</span>
+            </div>
+        </div>
+
+        <div class="place">
+            <img src="https://placehold.co/400x300?text=Fushimi+Inari" alt="삿포로후시미이나리 신사">
+            <div class="place-info">
+                <h3>삿포로후시미이나리 신사</h3>
+                <p>27개의 붉은색 도리이 문이 줄지어 서 있는 유서 깊은 신사입니다.</p>
+                <span class="tag">붉은 도리이 포토존</span>
+            </div>
+        </div>
+
+        <div class="place">
+            <img src="https://placehold.co/400x300?text=Mt+Moiwa" alt="모이와 산">
+            <div class="place-info">
+                <h3>모이와 산</h3>
+                <p>삿포로 최고의 파노라마 야경을 감상할 수 있는 산봉우리입니다.</p>
+                <span class="tag">환상적인 야경</span> <span class="tag">낭만적인 케이블카</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="day-card">
+        <h2 class="day-header">Day 3: 달콤한 디저트와 시원한 맥주</h2>
+        
+        <div class="place">
+            <img src="https://placehold.co/400x300?text=Shiroi+Koibito" alt="시로이코이비토 파크">
+            <div class="place-info">
+                <h3>시로이코이비토 파크</h3>
+                <p>홋카이도 명과 '시로이 고이비토' 초콜릿 테마파크입니다.</p>
+                <span class="tag">과자 제조 공정 견학</span> <span class="tag">동화 같은 정원</span>
+            </div>
+        </div>
+
+        <div class="place">
+            <img src="https://placehold.co/400x300?text=Beer+Museum" alt="삿포로 맥주 박물관">
+            <div class="place-info">
+                <h3>삿포로 맥주 박물관</h3>
+                <p>삿포로 맥주의 변천사를 볼 수 있는 옛 공장 건물입니다.</p>
+                <span class="tag">이국적인 붉은 벽돌</span> <span class="tag">신선한 맥주 시음</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="day-card">
+        <h2 class="day-header">Day 4: 신선한 해산물과 쇼핑</h2>
+        
+        <div class="place">
+            <img src="https://placehold.co/400x300?text=Nijo+Market" alt="니조 시장">
+            <div class="place-info">
+                <h3>니조 시장</h3>
+                <p>삿포로 도심 한가운데 위치한 전통 수산 시장입니다.</p>
+                <span class="tag">신선한 카이센동</span> <span class="tag">활기찬 시장 식당</span>
+            </div>
+        </div>
+        
+        <div class="place">
+            <img src="https://placehold.co/400x300?text=Free+Time" alt="자유 쇼핑">
+            <div class="place-info">
+                <h3>다누키코지 & 삿포로역 지하상가 (자유시간)</h3>
+                <p>여행의 마지막 날, 기념품과 드럭스토어 쇼핑을 즐겨보세요.</p>
+                <span class="tag">자유 일정</span>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
