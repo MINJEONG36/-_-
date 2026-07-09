@@ -44,14 +44,29 @@
         .place:last-child {
             border-bottom: none;
         }
-        /* 이미지 스타일 설정 */
+        /* 깨지지 않는 사진 자리 만들기 */
+        .image-placeholder {
+            width: 160px;
+            height: 120px;
+            background-color: #d1d8e0;
+            border-radius: 8px;
+            margin-right: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #778ca3;
+            font-size: 0.9em;
+            font-weight: bold;
+            text-align: center;
+            flex-shrink: 0; /* 크기 축소 방지 */
+        }
+        /* 나중에 진짜 이미지를 넣을 때 사용할 스타일 */
         .place img {
             width: 160px;
             height: 120px;
             object-fit: cover;
             border-radius: 8px;
             margin-right: 20px;
-            background-color: #ddd; /* 사진이 없을 때 회색 배경 */
         }
         .place-info {
             flex: 1;
@@ -76,10 +91,13 @@
             font-weight: bold;
         }
         
-        /* 모바일 화면 대응 */
         @media (max-width: 600px) {
             .place { flex-direction: column; }
-            .place img { width: 100%; height: 200px; margin-bottom: 15px; }
+            .image-placeholder, .place img { 
+                width: 100%; 
+                height: 200px; 
+                margin-bottom: 15px; 
+            }
         }
     </style>
 </head>
@@ -92,7 +110,7 @@
         <h2 class="day-header">Day 1: 도심의 매력과 미식 탐방</h2>
         
         <div class="place">
-            <img src="https://placehold.co/400x300?text=Odori+Park" alt="오도리 공원">
+            <div class="image-placeholder">오도리 공원<br>사진 자리</div>
             <div class="place-info">
                 <h3>오도리 공원</h3>
                 <p>삿포로 도심을 가로지르는 광활한 공원입니다.</p>
@@ -101,7 +119,7 @@
         </div>
         
         <div class="place">
-            <img src="https://placehold.co/400x300?text=TV+Tower" alt="삿포로 TV 타워">
+            <div class="image-placeholder">TV 타워<br>사진 자리</div>
             <div class="place-info">
                 <h3>삿포로 TV 타워</h3>
                 <p>오도리 공원 동쪽 끝에 자리한 삿포로의 랜드마크입니다.</p>
@@ -110,7 +128,7 @@
         </div>
 
         <div class="place">
-            <img src="https://placehold.co/400x300?text=Susukino" alt="스스키노">
+            <div class="image-placeholder">스스키노<br>사진 자리</div>
             <div class="place-info">
                 <h3>스스키노</h3>
                 <p>도쿄 이북에서 가장 큰 규모를 자랑하는 최대 번화가입니다.</p>
@@ -123,7 +141,7 @@
         <h2 class="day-header">Day 2: 고즈넉한 신사와 파노라마 야경</h2>
         
         <div class="place">
-            <img src="https://placehold.co/400x300?text=Hokkaido+Shrine" alt="홋카이도 신궁">
+            <div class="image-placeholder">홋카이도 신궁<br>사진 자리</div>
             <div class="place-info">
                 <h3>홋카이도 신궁</h3>
                 <p>울창한 숲속에 자리 잡은 홋카이도 최대 규모의 신사입니다.</p>
@@ -132,7 +150,7 @@
         </div>
 
         <div class="place">
-            <img src="https://placehold.co/400x300?text=Fushimi+Inari" alt="삿포로후시미이나리 신사">
+            <div class="image-placeholder">후시미이나리<br>사진 자리</div>
             <div class="place-info">
                 <h3>삿포로후시미이나리 신사</h3>
                 <p>27개의 붉은색 도리이 문이 줄지어 서 있는 유서 깊은 신사입니다.</p>
@@ -141,7 +159,7 @@
         </div>
 
         <div class="place">
-            <img src="https://placehold.co/400x300?text=Mt+Moiwa" alt="모이와 산">
+            <div class="image-placeholder">모이와 산<br>사진 자리</div>
             <div class="place-info">
                 <h3>모이와 산</h3>
                 <p>삿포로 최고의 파노라마 야경을 감상할 수 있는 산봉우리입니다.</p>
@@ -154,7 +172,7 @@
         <h2 class="day-header">Day 3: 달콤한 디저트와 시원한 맥주</h2>
         
         <div class="place">
-            <img src="https://placehold.co/400x300?text=Shiroi+Koibito" alt="시로이코이비토 파크">
+            <div class="image-placeholder">시로이코이비토<br>사진 자리</div>
             <div class="place-info">
                 <h3>시로이코이비토 파크</h3>
                 <p>홋카이도 명과 '시로이 고이비토' 초콜릿 테마파크입니다.</p>
@@ -163,7 +181,7 @@
         </div>
 
         <div class="place">
-            <img src="https://placehold.co/400x300?text=Beer+Museum" alt="삿포로 맥주 박물관">
+            <div class="image-placeholder">맥주 박물관<br>사진 자리</div>
             <div class="place-info">
                 <h3>삿포로 맥주 박물관</h3>
                 <p>삿포로 맥주의 변천사를 볼 수 있는 옛 공장 건물입니다.</p>
@@ -176,7 +194,7 @@
         <h2 class="day-header">Day 4: 신선한 해산물과 쇼핑</h2>
         
         <div class="place">
-            <img src="https://placehold.co/400x300?text=Nijo+Market" alt="니조 시장">
+            <div class="image-placeholder">니조 시장<br>사진 자리</div>
             <div class="place-info">
                 <h3>니조 시장</h3>
                 <p>삿포로 도심 한가운데 위치한 전통 수산 시장입니다.</p>
@@ -185,7 +203,7 @@
         </div>
         
         <div class="place">
-            <img src="https://placehold.co/400x300?text=Free+Time" alt="자유 쇼핑">
+            <div class="image-placeholder">자유 일정<br>사진 자리</div>
             <div class="place-info">
                 <h3>다누키코지 & 삿포로역 지하상가 (자유시간)</h3>
                 <p>여행의 마지막 날, 기념품과 드럭스토어 쇼핑을 즐겨보세요.</p>
